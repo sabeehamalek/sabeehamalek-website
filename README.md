@@ -1,2 +1,2 @@
-# sabeehamalek.github.io
-Personal academic and research website
+# sabeehamalek.com
+Official academic website of Sabeeha Malek, PhD
