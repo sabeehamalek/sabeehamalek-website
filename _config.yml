@@ -1,0 +1,5 @@
+url: "https://sabeehamalek.com"
+
+plugins:
+  - jekyll-redirect-from
+  - jekyll-sitemap
